@@ -1,1 +1,0 @@
-Hei! Her kommer dokumentasjonen etter hvert.
