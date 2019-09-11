@@ -14,9 +14,9 @@
 
 ### Feature branch
 Det lages en branch per issue. Disse navngies på følgende måte.
-> * feature/<kallenavn>/<issue name>
-> * bug/<kallenavn>/<issue name>
-> * fix/<kallenavn>/<issue name>
+`* feature/<kallenavn>/<issue name>`
+`* bug/<kallenavn>/<issue name>`
+`* fix/<kallenavn>/<issue name>`
 
 
 # Code review
