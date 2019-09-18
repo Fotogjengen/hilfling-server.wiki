@@ -9,8 +9,8 @@
 * Velg merge, ikke rebase når du kan
 
 ### Branches
-* Master-branch brukes som deploy
-* Fotogjengen har som mål å push til master hver proggehelg
+* Når du pusher til master, blir det sendt til Travis som kjører tester. Dersom testene blir godkjent, blir det du pushet lagt i staging.
+* Fra staging klikk-pusher man til prod
 
 #### Feature branch
 Det lages en branch per issue. Disse navngies på følgende måte.
