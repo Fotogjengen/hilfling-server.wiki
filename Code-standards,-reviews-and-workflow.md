@@ -32,6 +32,8 @@ Explanation of the columns:
 * Vi bruker [gitemojis]( https://gitmoji.carloscuesta.me/) i alle commit-meldinger
 * Alle commits skrives på engelsk
 * Holde commits så clean som mulig
+* The message should be describing and accurate
+* **Put some effort into writing the commit**
 
 ### 5.2 Merge eller rebase?
 * Velg merge, ikke rebase når du kan
