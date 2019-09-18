@@ -19,7 +19,7 @@ Det lages en branch per issue. Disse navngies på følgende måte.
 * `fix/<kallenavn>/<issue name>`
 
 
-## 1.2 Code review
+## 2 Code review
 * Når man merger inn i dev skal det bestandig lages Pull Requests
 * Alle på teamet skal godkjenne en PR før den merges
 * Når PR er blitt godkjent av alle, kan siste person som godkjenner det merge den inn i dev.
