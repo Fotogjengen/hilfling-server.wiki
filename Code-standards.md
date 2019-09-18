@@ -21,5 +21,6 @@ Det lages en branch per issue. Disse navngies på følgende måte.
 
 ## 2 Code review
 * Når man merger inn i dev skal det bestandig lages Pull Requests
-* Alle på teamet skal godkjenne en PR før den merges
-* Når PR er blitt godkjent av alle, kan siste person som godkjenner det merge den inn i dev.
+* Alle på teamet skal godkjenne en PR før den merges.
+* Dersom man ikke godkjenner en PR, skal personen som opprettet PRen fikse kommentarene man har fått
+* Når PR er blitt godkjent av alle, kan siste person som godkjenner det merge den inn i dev
