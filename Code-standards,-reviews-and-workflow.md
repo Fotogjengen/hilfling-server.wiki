@@ -36,7 +36,7 @@ Explanation of the columns:
 * **Put some effort into writing the commit**
 
 ### 5.2 Merge eller rebase?
-* Velg merge, ikke rebase når du kan
+* Velg merge, men gjerne rebase noen egne commits hvis det er mye små commits for å fikse på en og samme ting
 
 ### 5.3 Branches
 * Når du pusher til master, blir det sendt til Travis som kjører tester. Dersom testene blir godkjent, blir det du pushet lagt i staging.
