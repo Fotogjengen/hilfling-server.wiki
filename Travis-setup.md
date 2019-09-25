@@ -1,5 +1,5 @@
 ## Hva skal vi gjøre?
-I denne Travis setup-guiden skal vi se på hvordan man lager et private/public key-pair [Asymmetrisk kryptografi](https://en.wikipedia.org/wiki/Public-key_cryptography), ofte blir dette omtalt som en ssh-key.
+I denne Travis setup-guiden skal vi se på hvordan man lager et [private/public key-pair](https://en.wikipedia.org/wiki/Public-key_cryptography), ofte blir dette omtalt som en ssh-key.
 
 Vi skal også kryptere denne privatnøkkelen slik at vi kan lagre privatnøkkelen vår på en trygg måte i public space, og så blir denne dekryptert når travis ssh-er inn på serveren.
 
