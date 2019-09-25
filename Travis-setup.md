@@ -76,3 +76,4 @@ git pull origin master
 docker-compose up -d --build
 '
 ```
+* Det er viktig å ha med git-kommandoene da de sørger for at man ikke får merge-conflicts inne på serveren.
