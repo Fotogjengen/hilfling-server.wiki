@@ -2,7 +2,7 @@ Vi bruker version 2.0 av [traefik](https://traefik.io/)
 
 Vi bruker et repo, *hilfling-server* for server-wide configs, som reverse proxy (traefik) og eventuelle load-balancers og caching muligheter vi kanskje legger til i fremtiden.
 
-Siden siden kodebasen vår ligger i flere repos og derfor har flere docker-compose stacks har vi laget et externt docker network som er uavhengig lokale docker stacks.
+Siden siden kodebasen vår ligger i flere repos og derfor har flere docker-compose stacks har vi laget et externt docker network som er uavhengig lokale docker stacks. For å lage nettverket brukte vi følgende kommando. 
 
 `docker network create traefik`
 
