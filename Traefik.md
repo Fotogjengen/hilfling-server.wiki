@@ -6,7 +6,7 @@ Siden siden kodebasen vår ligger i flere repos og derfor har flere docker-compo
 
 `docker network create traefik`
 
-Ellers er all treafik configurasjon til nå i docker-compose.yml.
+Ellers er all treafik configurasjon til nå i docker-compose.yml i dette repoet.
 Vi har gjort webui tilgjengelig på port :8080
 For mer dokumentasjon sjekk ut [https://docs.traefik.io/providers/docker/](https://docs.traefik.io/providers/docker/)
 
