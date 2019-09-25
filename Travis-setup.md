@@ -1,5 +1,3 @@
-# Travis setup
-
 ## Hva skal vi gjøre?
 I denne Travis setup-guiden skal vi se på hvordan man lager et private/public key-pair [Asymmetrisk kryptografi](https://en.wikipedia.org/wiki/Public-key_cryptography), ofte blir dette omtalt som en ssh-key.
 
