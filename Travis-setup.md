@@ -11,7 +11,7 @@ Etter det må det lages noen nice scripts som tester og deployer appen. Et eksem
 2. Kopier den private ssh-key over til prosjektmappe på din PC/Mac
 `scp hilfling@<hilfling's server-IP>:<path til private key> <path til sted på din pc du vil lagre private key>`
 3. `touch .travis.yml && travis encrypt-file <path til private key> --add && rm -rf <path til private key>`
-    * Dette lager en travis config fil og legger inn den krypterte versjonen av private key i denne config filen. Den ser slik ut: 
+    * Dette lager en travis config fil, legger inn den krypterte versjonen av private key i denne config filen og sletter den private key'en fra repoet. Den ser slik ut: 
 
 `- openssl aes-256-cbc -K $encrypted_5d6890140f0b_key -iv $encrypted_5d6890140f0b_iv
   -in <private key>.enc -out <private key> -d`
