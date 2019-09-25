@@ -1,3 +1,5 @@
+TODO: Skrive en artikkel for hvorfor vi har en reverse proxy
+
 Vi bruker version 2.0 av [traefik](https://traefik.io/)
 
 Vi bruker et repo, *hilfling-server* for server-wide configs, som reverse proxy (traefik) og eventuelle load-balancers og caching muligheter vi kanskje legger til i fremtiden.
