@@ -1,0 +1,41 @@
+# Travis setup
+
+1. Lag en ssh-key på server.
+2. Kopier den private ssh-key over til prosjektmappe på din PC/Mac
+3. `touch .travis.yml && travis encrypt-file ./deploy_key --add`
+    * Dette lager en travis config fil og legger inn den krypterte versjonen av private key i denne config filen. Den ser slik ut: 
+
+`- openssl aes-256-cbc -K $encrypted_5d6890140f0b_key -iv $encrypted_5d6890140f0b_iv
+  -in deploy_key.enc -out ./deploy_key -d`
+
+4. Nå sletter du private key fra PCen din for den trengs ikke lenger andre steder enn på serveren.
+5. Det neste du trenger er et fint lite oppsett av environment. Her har vi lagt til IP adressen på hilfling-serveren som en environment variabel.
+ 
+`language: node_js
+node_js:
+- node
+env:
+- SERVER_IP_ADDRESS=157.245.40.180
+`
+
+6. Etter dette må vi definere hva som skal kjøre under test stadiet. 
+## 
+`
+language: node_js
+node_js:
+- node
+env:
+- SERVER_IP_ADDRESS=157.245.40.180
+before_install:
+- openssl aes-256-cbc -K $encrypted_5d6890140f0b_key -iv $encrypted_5d6890140f0b_iv
+  -in deploy_key.enc -out ./deploy_key -d
+- eval "$(ssh-agent -s)"
+- chmod 600 ./deploy_key
+- echo -e "Host $SERVER_IP_ADDRESS\n\tStrictHostKeyChecking no\n" >> ~/.ssh/config
+- ssh-add ./deploy_key
+script:
+- bash scripts/test.sh
+after_success:
+- bash scripts/deploy.sh
+
+`
