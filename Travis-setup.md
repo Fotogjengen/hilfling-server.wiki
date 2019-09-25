@@ -5,8 +5,9 @@ Vi skal også kryptere denne privatnøkkelen slik at vi kan lagre privatnøkkele
 
 Etter det må det lages noen nice scripts som tester og deployer appen. Et eksempel på hvordan deploye er å finne nederst på siden. :)
 
-1. Lag en ssh-key på server hvis det ikke er en der fra før av. De ligger i `~/.ssh` og heter som regel id_rsa for private key og id_rsa.pub for public key. ALDRI del id_rsa med noen og ALDRI ha den med i en eneste git commit!
-    * Slik lager du en ny ssh-key hvis det trengs: `ssh-keygen`
+1. Lag en ssh-key på server hvis det ikke er en der fra før av. 
+* **Dersom den finnes fra før** av ligger det i `~/.ssh` og heter som regel id_rsa for private key og id_rsa.pub for public key. ALDRI del id_rsa med noen og ALDRI ha den med i en eneste git commit!
+    * **Dersom du må lage en ny** ssh-nøkkel skriver du: `ssh-keygen`
 2. Kopier den private ssh-key over til prosjektmappe på din PC/Mac
 `scp hilfling@<hilfling's server-IP>:<path til private key> <path til sted på din pc du vil lagre private key>`
 3. `touch .travis.yml && travis encrypt-file <path til private key> --add && rm -rf <path til private key>`
