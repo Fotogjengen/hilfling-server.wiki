@@ -2,7 +2,7 @@
 
 1. Lag en ssh-key på server hvis det ikke er en der fra før av. De ligger i `~/.ssh` og heter som regel id_rsa for private key og id_rsa.pub for public key. ALDRI del id_rsa med noen og ALDRI ha den med i en eneste git commit!
 2. Kopier den private ssh-key over til prosjektmappe på din PC/Mac
-3. `touch .travis.yml && travis encrypt-file ./deploy_key --add`
+3. `touch .travis.yml && travis encrypt-file ./deploy_key --add && rm -rf ./deploy_key`
     * Dette lager en travis config fil og legger inn den krypterte versjonen av private key i denne config filen. Den ser slik ut: 
 
 `- openssl aes-256-cbc -K $encrypted_5d6890140f0b_key -iv $encrypted_5d6890140f0b_iv
