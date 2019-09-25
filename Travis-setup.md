@@ -21,7 +21,7 @@ env:
 
 5. Etter dette må vi definere hva som skal kjøre under test stadiet. 
 ## 
-`
+```
 language: node_js
 node_js:
 - node
@@ -39,4 +39,4 @@ script:
 after_success:
 - bash scripts/deploy.sh
 
-`
+```
