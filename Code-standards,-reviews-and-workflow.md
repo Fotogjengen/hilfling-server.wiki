@@ -5,7 +5,7 @@
 * Extern-frontend: ReactJS + TypeScript + SASS
 * Photo-backend: Node + ExpressJS + TypeScript
 * Auth-backend: GO
-* Photo-database: Postgress
+* Photo-database: Postgres
 * User-backend: ?
 
 ### 1.2 Tools
