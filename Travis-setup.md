@@ -12,10 +12,10 @@
 5. Det neste du trenger er et fint lite oppsett av environment. Her har vi lagt til IP adressen på hilfling-serveren som en environment variabel.
  
 `language: node_js
-node_js:
-- node
-env:
-- SERVER_IP_ADDRESS=157.245.40.180
+    node_js:
+    - node
+ env:
+    - SERVER_IP_ADDRESS=157.245.40.180
 `
 
 6. Etter dette må vi definere hva som skal kjøre under test stadiet. 
