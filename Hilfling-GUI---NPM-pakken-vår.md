@@ -27,7 +27,7 @@ For å rendre komponenten i storybook må filen hete `<komponentnavn>.stories.ts
 ## Publisere nye versjoner til NPM
 ### TL;DR
 1. `npm login` med fotogjengen-web bruker
-2. `npm patch` eller `npm version <version number>`, sistnevnte for breaking changes
+2. `npm version patch` eller `npm version <version number>`, sistnevnte for breaking changes
 3. `npm publish`
 
 For å publisere til NPM må vi logge inn med kommandoen `npm login`. Vi logger inn med fotogjengen-web brukeren vår.
@@ -35,7 +35,7 @@ For å publisere til NPM må vi logge inn med kommandoen `npm login`. Vi logger 
 Deretter må versjonsnummeret til pakken oppdateres. Dette kan gjøres på 3 forskjellige måter:
 1. Redigere package.json (Ikke anbefalt)
 2. `npm version <version-number>` (Dersom vi skal oppgradere major version med breaking changes)
-3. `npm patch` (Dersom vi skal inkrementere versionsnummer, altså ingen breaking changes)
+3. `npm version patch` (Dersom vi skal inkrementere versionsnummer, altså ingen breaking changes)
 
 Etter det er det bare å kjøre `npm publish`. Dette scriptet kjører først `npm run prepare` som kompilerer prosjektet og så blir prosjektet publisert til npm. [package.json finnes her](https://github.com/Fotogjengen/hilfling-gui/blob/master/package.json).
 
